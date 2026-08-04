@@ -20,6 +20,9 @@ agent_created: true
 **核心定位：决策建议工具，不是决策者。** 只负责客观评价，给出分析结论和风险提示。做不做、怎么做，完全由用户决定。再智能的分析也替代不了用户自己的判断。
 *Core positioning: A decision-support tool, NOT a decision-maker. It provides objective evaluation, analysis, and risk warnings. The user always makes the final call. No amount of smart analysis replaces your own judgment.*
 
+> 💡 **这是一款反自嗨的神器**——点子多了，不一定是好点子多，很多点子不值得投入精力和时间。所以金点子可以帮你理性分析你所谓的点子，到底是**馊点子、孬点子、自嗨的点子，还是金点子**……将有限的精力和时间，投入到金点子上吧。
+> *💡 Anti-Self-Indulgence Tool — Many ideas doesn't mean many good ideas. Golden Idea helps you rationally separate trash ideas, mediocre ideas, self-indulgent ideas from true golden ideas. Invest your limited time and energy in the golden ones.*
+
 ---
 
 ## 术语说明 / Glossary
